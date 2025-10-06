@@ -1,0 +1,14 @@
+# Ignorar pasta vscode
+
+.vscode/*
+
+# Ignorar arquivos de texto
+
+*.pdf
+*.doc
+*.docx
+
+# Ignorar gerenciadores de pacotes
+.venv/
+__pycache__/
+.pytest_cache/
